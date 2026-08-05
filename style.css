@@ -78,6 +78,7 @@ img {
   font-size: 1.1rem;
   font-weight: 700;
   text-decoration: none;
+  
 }
 
 .nav-links {
@@ -103,6 +104,10 @@ img {
   align-items: center;
   gap: 2rem;
   padding: 4rem 0 3rem;
+}
+.name{
+  color:black;
+  background: transparent;
 }
 
 .eyebrow {
@@ -170,11 +175,14 @@ img {
   background: var(--primary-dark);
   color: white;
   border: 1px solid var(--border);
+  
 }
 
 .btn.secondary:hover,
 .btn.secondary:focus-visible {
   background: var(--primary-dark);
+  transform:rotate(360deg);
+  
 }
 
 .section {
@@ -217,6 +225,17 @@ img {
   margin-top: 0;
   margin-bottom: 0.4rem;
 }
+
+.card.skill-card:hover{
+  transition: 0.2s ease;
+  transform: scale(120%);
+}
+
+.card.project-card:hover{
+  transition: 0.2s ease;
+  transform: scale(110%);
+}
+
 
 .project-card img {
   width: 300%;
